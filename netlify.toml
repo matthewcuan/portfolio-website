@@ -10,10 +10,3 @@
   [headers.values]
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
-
-# Branch and pull request builds include the design switcher.
-[context.branch-deploy]
-  command = "npm run build:preview"
-
-[context.deploy-preview]
-  command = "npm run build:preview"

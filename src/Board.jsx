@@ -66,7 +66,7 @@ export default function Board() {
     cells.current.querySelector(`[data-cell="${next}"]`).focus();
   };
 
-  let status = "Work out the rule from the two examples, then paint the answer.";
+  let status = "Find the rule in the examples, then paint the answer.";
   if (solved) status = shown ? `The rule: ${puzzle.rule}` : `Solved. ${puzzle.rule}`;
 
   return (

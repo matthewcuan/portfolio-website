@@ -1,5 +1,0 @@
-.preview-bar { position: fixed; z-index: 40; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); display: flex; padding: 4px; border-radius: 10px; background: #111; color: #fff; box-shadow: 0 0 0 1px #ffffff40, 0 8px 24px #0004; font: 500 15px/1 system-ui, sans-serif; }
-.preview-bar button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 7px; background: none; color: #ddd; }
-.preview-bar button[aria-pressed=true] { background: #fff; color: #111; }
-#root { padding-bottom: 0; }
-footer { padding-bottom: 96px !important; }
