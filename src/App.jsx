@@ -1,9 +1,7 @@
 import "@fontsource-variable/schibsted-grotesk";
-import "@fontsource-variable/archivo/wdth.css";
 import Board from "./Board";
 import content from "./content";
 import CopyEmail from "./CopyEmail";
-import SmartCard from "./SmartCard";
 
 const { jobs, masters, projects, bachelors, skills, links, email } = content;
 const { arc, trading } = projects;
@@ -43,15 +41,14 @@ export default function App() {
 
       <main id="main">
         <section className="hero" id="top">
+          <h1>{content.headline}</h1>
           <div className="who">
-            <h1>{content.headline}</h1>
-            <p>{content.intro}</p>
+            {content.intro.map((p) => <p key={p}>{p}</p>)}
             <div className="actions">
               <a className="button" href="#contact">Get in touch</a>
               <a href={links.resume} target="_blank" rel="noreferrer">Résumé (PDF)</a>
             </div>
           </div>
-          <SmartCard card={content.card} />
         </section>
 
         <section id="work" className="band">
@@ -66,6 +63,7 @@ export default function App() {
             <p>{masters.degree}</p>
             <p>{masters.period}</p>
           </header>
+          <p className="after">{masters.summary}</p>
           <article className="arc">
             <div>
               <h4>{arc.name}</h4>
