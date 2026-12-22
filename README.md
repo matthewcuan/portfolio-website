@@ -1,35 +1,22 @@
-# Portfolio Website
+# matthewcuan.com
 
-[Link to live website](https://matthew-cuan.com/)
+Personal portfolio. React and Vite, deployed by Netlify from `main`.
 
-## Overview
-
-Personal portfolio website created with React
-
-## Technologies
-
-React, JavaScript, HTML, CSS, bootstrap
-
-## Dependencies
-
-React, framer-motion (animation), fortawesome (fonts), react-slick (carousel)
-
-## Deployment
-
-To get started:
-
-```
-git clone https://github.com/matthewcuan/portfolio-website.git
-cd portfolio-website
-```
-
-To run:
+## Run it
 
 ```
 npm install
-npm start
+npm run dev
 ```
 
-## Notes
+`npm run dev` opens with a switcher for comparing the designs. `npm run build` ships only the live design, with no switcher.
 
-This app is optimized for desktop. Responsiveness will be implemented in the future.
+## Where things are
+
+- `src/content.js`: all the copy. Edit this to update any design.
+- `src/versions/puzzle`: the live design, with a playable pattern puzzle.
+- `src/versions/sentence`: a biography that expands as you click it.
+- `src/versions/card`: a smart card you can flip.
+- `src/preview`: the switcher, included in dev, branch and pull request builds only.
+
+To ship a different design, change the import in `src/main.jsx`, then delete the folders you don't need.
